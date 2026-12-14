@@ -1,0 +1,6 @@
+gradio>=4.0.0
+huggingface_hub
+# 可以在此處加入其他您需要的套件，例如：
+# numpy
+# pandas
+# requests
